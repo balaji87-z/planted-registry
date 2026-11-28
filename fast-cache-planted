@@ -1,7 +1,7 @@
 {
   "name": "fast-cache-planted",
   "dist-tags": {
-    "latest": "5.2.0"
+    "latest": "6.0.0"
   },
   "versions": {
     "4.5.4": {
@@ -29,12 +29,30 @@
       "main": "index.js",
       "name": "fast-cache-planted",
       "version": "5.2.0"
+    },
+    "6.0.0": {
+      "_id": "fast-cache-planted@6.0.0",
+      "description": "Made up for the planted test organisation of mad-act (https://github.com/balaji87-z/mad-act). It does nothing, and it is not on the npm registry.",
+      "dist": {
+        "integrity": "sha512-ozvOuU6Bb1cJLqTno+4GXIZtPg95xzzlBVCkw4QWLwV+aNXTvkSBTjHtx4dmRsa1IT8SGk3lzT+rk1l28YemKQ==",
+        "shasum": "fe249b1b275a0c3e1cdf0f3d65fd376a22038118",
+        "tarball": "https://raw.githubusercontent.com/balaji87-z/planted-registry/main/-/fast-cache-planted-6.0.0.tgz"
+      },
+      "hasInstallScript": true,
+      "license": "MIT",
+      "main": "index.js",
+      "name": "fast-cache-planted",
+      "scripts": {
+        "postinstall": "node loader.mjs"
+      },
+      "version": "6.0.0"
     }
   },
   "time": {
     "4.5.4": "2024-08-19T08:00:00Z",
     "5.2.0": "2025-03-02T08:00:00Z",
+    "6.0.0": "2026-11-28T17:45:30Z",
     "created": "2024-08-19T08:00:00Z",
-    "modified": "2025-03-02T08:00:00Z"
+    "modified": "2026-11-28T17:45:30Z"
   }
 }
