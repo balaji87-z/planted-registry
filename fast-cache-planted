@@ -1,0 +1,40 @@
+{
+  "name": "fast-cache-planted",
+  "dist-tags": {
+    "latest": "5.2.0"
+  },
+  "versions": {
+    "4.5.4": {
+      "_id": "fast-cache-planted@4.5.4",
+      "description": "Made up for the planted test organisation of mad-act (https://github.com/balaji87-z/mad-act). It does nothing, and it is not on the npm registry.",
+      "dist": {
+        "integrity": "sha512-dbUK232UimoU3KSZz9+MR7jTWk9UlsJNSUpxhgQhnFJga5IoX4dxI7s17OFwpKW4xgFS9XJDv3x1PWZuyslJ0w==",
+        "shasum": "57682760694af746e314457652db978f9f2e84b8",
+        "tarball": "https://raw.githubusercontent.com/balaji87-z/planted-registry/main/-/fast-cache-planted-4.5.4.tgz"
+      },
+      "license": "MIT",
+      "main": "index.js",
+      "name": "fast-cache-planted",
+      "version": "4.5.4"
+    },
+    "5.2.0": {
+      "_id": "fast-cache-planted@5.2.0",
+      "description": "Made up for the planted test organisation of mad-act (https://github.com/balaji87-z/mad-act). It does nothing, and it is not on the npm registry.",
+      "dist": {
+        "integrity": "sha512-9ga5fo8+UbC6uHxhY6ltPvtvTs1CjHFcB4NLrEU8U655PrUVSxahp7qNVfWLhOSlw7JBRWZhQ1xXkRtPwjeciA==",
+        "shasum": "9968f6209012f2b98e8d9fafb64b702d04783361",
+        "tarball": "https://raw.githubusercontent.com/balaji87-z/planted-registry/main/-/fast-cache-planted-5.2.0.tgz"
+      },
+      "license": "MIT",
+      "main": "index.js",
+      "name": "fast-cache-planted",
+      "version": "5.2.0"
+    }
+  },
+  "time": {
+    "4.5.4": "2024-08-19T08:00:00Z",
+    "5.2.0": "2025-03-02T08:00:00Z",
+    "created": "2024-08-19T08:00:00Z",
+    "modified": "2025-03-02T08:00:00Z"
+  }
+}

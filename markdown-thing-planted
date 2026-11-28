@@ -1,0 +1,26 @@
+{
+  "name": "markdown-thing-planted",
+  "dist-tags": {
+    "latest": "3.0.0"
+  },
+  "versions": {
+    "3.0.0": {
+      "_id": "markdown-thing-planted@3.0.0",
+      "description": "Made up for the planted test organisation of mad-act (https://github.com/balaji87-z/mad-act). It does nothing, and it is not on the npm registry.",
+      "dist": {
+        "integrity": "sha512-DrvcygGWn27Fyr0Nm0bRZeZ1YmvVuu8qSGHXWaegB8WaiE/nCIaWaPCxV7IPX7OvbK51NaaA0PN0claiN/yZhg==",
+        "shasum": "920d254d000ae138bd09ea009589bfcd54a6d192",
+        "tarball": "https://raw.githubusercontent.com/balaji87-z/planted-registry/main/-/markdown-thing-planted-3.0.0.tgz"
+      },
+      "license": "MIT",
+      "main": "index.js",
+      "name": "markdown-thing-planted",
+      "version": "3.0.0"
+    }
+  },
+  "time": {
+    "3.0.0": "2025-04-01T06:00:00Z",
+    "created": "2025-04-01T06:00:00Z",
+    "modified": "2025-04-01T06:00:00Z"
+  }
+}

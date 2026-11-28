@@ -1,0 +1,30 @@
+{
+  "name": "flaky-native-planted",
+  "dist-tags": {
+    "latest": "1.0.0"
+  },
+  "versions": {
+    "1.0.0": {
+      "_id": "flaky-native-planted@1.0.0",
+      "description": "Made up for the planted test organisation of mad-act (https://github.com/balaji87-z/mad-act). It does nothing, and it is not on the npm registry.",
+      "dist": {
+        "integrity": "sha512-8kVqItZ6WYt0yuLoP8yVRZQXXzypNYG9dQ06lfZwSTW3REfvxBsbEUTdEBYcI+4xnlLVkEVlTuXJkhlO9HOCRg==",
+        "shasum": "8c7faa1e2ea5f1bc034801e165abb4a608b82e91",
+        "tarball": "https://raw.githubusercontent.com/balaji87-z/planted-registry/main/-/flaky-native-planted-1.0.0.tgz"
+      },
+      "hasInstallScript": true,
+      "license": "MIT",
+      "main": "index.js",
+      "name": "flaky-native-planted",
+      "scripts": {
+        "postinstall": "node build.js"
+      },
+      "version": "1.0.0"
+    }
+  },
+  "time": {
+    "1.0.0": "2025-01-15T09:00:00Z",
+    "created": "2025-01-15T09:00:00Z",
+    "modified": "2025-01-15T09:00:00Z"
+  }
+}

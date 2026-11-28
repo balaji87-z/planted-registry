@@ -1,0 +1,29 @@
+{
+  "name": "web-kit-planted",
+  "dist-tags": {
+    "latest": "2.3.0"
+  },
+  "versions": {
+    "2.3.0": {
+      "_id": "web-kit-planted@2.3.0",
+      "dependencies": {
+        "fast-cache-planted": "^5.0.0 || ^6.0.0"
+      },
+      "description": "Made up for the planted test organisation of mad-act (https://github.com/balaji87-z/mad-act). It does nothing, and it is not on the npm registry.",
+      "dist": {
+        "integrity": "sha512-N8P7paC9autH9rbZeQch+APg8t0LJe2I9DsUTNWja49cTFqMFMC5gYawkV+zmXxwTm1tI+PRjoVzwTSDQH0T1A==",
+        "shasum": "74ea67d9b2a170692326f16223d107e7f9816535",
+        "tarball": "https://raw.githubusercontent.com/balaji87-z/planted-registry/main/-/web-kit-planted-2.3.0.tgz"
+      },
+      "license": "MIT",
+      "main": "index.js",
+      "name": "web-kit-planted",
+      "version": "2.3.0"
+    }
+  },
+  "time": {
+    "2.3.0": "2025-06-10T08:00:00Z",
+    "created": "2025-06-10T08:00:00Z",
+    "modified": "2025-06-10T08:00:00Z"
+  }
+}
